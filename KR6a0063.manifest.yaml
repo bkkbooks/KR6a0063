@@ -33,7 +33,7 @@ assets:
   - {seq: 0, filename: KR6a0063_000.yaml, hash: 'sha256:fde6a9fb88039ddf718be62d8604f7badfab990b45a510aba403d20409b9668e'}
   - {seq: 1, filename: KR6a0063_001.yaml, hash: 'sha256:8cc86fe08a30e7e9d70b8a7d3ef9f1105c7332f2dbfffaf987149699e6e877f7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0063_000.markers.yaml, hash: 'sha256:7e0635adafb2406c563d35207585599da63ee5368b1b814db3cc35f0e339302d'}
+  - {seq: 0, role: markers, filename: assets/KR6a0063_000.markers.yaml, hash: 'sha256:743cd620a7337a60eb70d7e47882b79e6c847aefcd2809c26d7844b7a7757ecd'}
   - {seq: 1, role: markers, filename: assets/KR6a0063_001.markers.yaml, hash: 'sha256:ee7e117a1189a7496c89c3e735404df43978a64a4dab71b73ba6e472e6fcd42d'}
 table_of_contents:
 - ref:
@@ -46,7 +46,7 @@ table_of_contents:
   label: 佛說解夏經
   type: juan
   level: 1
-hash: sha256:852b087de7e539cfcd41179ab65c4826867c2cca57f17cbce5705e8072c9d726
+hash: sha256:23b95e7c862dafb7e0cc6b520326376c0bc344f661ee359c173a26af8d7a88af
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
